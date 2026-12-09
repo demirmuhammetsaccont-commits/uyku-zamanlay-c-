@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Uyku Zamanlayıcı</string>
+    <string name="a11y_label">Uyku Zamanlayıcı</string>
+    <string name="a11y_description">Zamanlayıcı dolduğunda projektörü kapatmak için ekranı kilitler veya güç menüsündeki Kapat düğmesine basar. Başka hiçbir amaçla kullanılmaz.</string>
+</resources>
